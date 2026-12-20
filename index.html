@@ -466,6 +466,14 @@
         white-space: pre-wrap;
       }
 
+      /* December 20, 2026 only: the custom Christmas program has
+         thirteen Speaker/Music rows, so its card (class dec20-2026,
+         added only for that date) sits slightly tighter to fit one
+         screen as well as possible. No other Sunday is affected. */
+      .program.dec20-2026 .row { padding: 4px 0; }
+      .program.dec20-2026 .section-mark { margin-top: 10px; }
+      .program.dec20-2026 .special-banner { padding: 9px 14px; margin-top: 8px; }
+
       footer {
         margin-top: 20px;
         text-align: center;
@@ -597,6 +605,13 @@
         .leaders .row { padding: 3.5px 0; }
         .leaders .row .r-label { width: 118px; }
         .leaders-contact { margin-top: 8px; font-size: 11.5px; }
+        .program.dec20-2026 .row { padding: 1.2px 0; }
+        .program.dec20-2026 .row .r-value { font-size: 16px; line-height: 1.12; }
+        .program.dec20-2026 .section-mark { margin-top: 4px; }
+        .program.dec20-2026 .special-banner { padding: 5px 10px; margin-top: 5px; }
+        .program.dec20-2026 .special-banner .sb-title { font-size: 17px; }
+        .program.dec20-2026 .special-banner .sb-kicker { margin-bottom: 1px; }
+        .program.dec20-2026 .tba { padding: 2px 0 3px !important; }
       }
       @media (max-width: 360px) {
         .program { padding-left: 11px; padding-right: 11px; }
@@ -658,6 +673,9 @@
         .leaders .row .r-label { width: 176px; font-size: 10.5px; padding-top: 2px; }
         .leaders .row .r-value { font-size: 15.5px; }
         .leaders-contact { margin-top: 8px; font-size: 11px; }
+        .program.dec20-2026 .row { padding: 1.8px 0; }
+        .program.dec20-2026 .section-mark { margin-top: 5px; }
+        .program.dec20-2026 .special-banner { padding: 4px 10px; margin-top: 5px; }
       }
       @media (prefers-reduced-motion: no-preference) {
         body, .program, .leaders, .special-banner, .theme-switch, .theme-switch button {
@@ -690,27 +708,35 @@
            only runs after the page has painted, re-picks the Sunday
            for the viewer's date; if it never runs, this written-in
            program simply stays up. -->
-      <main class="program" id="programCard" aria-live="polite">
-        <h2 class="program-date">Sunday, December 13, 2026</h2>
+      <main class="program dec20-2026" id="programCard" aria-live="polite">
+        <h2 class="program-date">Sunday, December 20, 2026</h2>
         <div class="section-mark">Presiding &amp; Music</div>
-        <div class="row"><div class="r-label">Presiding</div><div class="r-value">Pres Mark Ellis</div></div>
+        <div class="row"><div class="r-label">Presiding</div><div class="r-value">Bishop Ken Arima</div></div>
         <div class="row"><div class="r-label">Conducting</div><div class="r-value">Bishop Ken Arima</div></div>
-        <div class="row"><div class="r-label">Organist</div><div class="r-value">Ryo Oshiro</div></div>
+        <div class="row"><div class="r-label">Organist</div><div class="r-value">Nora Waiwaiole</div></div>
         <div class="row"><div class="r-label">Music Leader</div><div class="r-value">Lori Lomu</div></div>
         <div class="section-mark">Opening</div>
         <div class="row"><div class="r-label">Opening Hymn</div><div class="r-value"><a class="hymn-link" href="https://www.churchofjesuschrist.org/study/manual/hymns/hark-the-herald-angels-sing?lang=eng" target="_blank" rel="noopener" aria-label="Hymn 209, Hark! The Herald Angels Sing — lyrics on the Church website"><span class="hymn-no">209</span>Hark! The Herald Angels Sing</a></div></div>
-        <div class="row"><div class="r-label">Opening Prayer</div><div class="r-value">Haylie Furtado</div></div>
         <div class="section-mark">Sacrament</div>
-        <div class="row"><div class="r-label">Sacrament Hymn</div><div class="r-value"><a class="hymn-link" href="https://www.churchofjesuschrist.org/study/manual/hymns/in-humility-our-savior?lang=eng" target="_blank" rel="noopener" aria-label="Hymn 172, In Humility, Our Savior — lyrics on the Church website"><span class="hymn-no">172</span>In Humility, Our Savior</a></div></div>
+        <div class="row"><div class="r-label">Sacrament Hymn</div><div class="r-value"><a class="hymn-link" href="https://www.churchofjesuschrist.org/study/manual/hymns/as-now-we-take-the-sacrament?lang=eng" target="_blank" rel="noopener" aria-label="Hymn 169, As Now We Take the Sacrament — lyrics on the Church website"><span class="hymn-no">169</span>As Now We Take the Sacrament</a></div></div>
         <p class="tba" style="padding-bottom:6px;">Administration of the Sacrament</p>
+        <div class="special-banner"><p class="sb-kicker">Special Program</p><p class="sb-title">Christmas Program by Ryo</p></div>
         <div class="section-mark">Speakers &amp; Music</div>
-        <div class="row music"><div class="r-label">Music</div><div class="r-value">Ziona Lyman, Malie Lyman &amp; Pomai Fatongia</div></div>
-        <div class="row"><div class="r-label">Speaker</div><div class="r-value">Nani Fujiwara</div></div>
-        <div class="row music"><div class="r-label">Music</div><div class="r-value">Amber Tai-Hook, Kalani Shelford, Anna Logan, and Nani Fujiwara</div></div>
-        <div class="row"><div class="r-label">Speaker</div><div class="r-value">Leimana Fujiwara</div></div>
+        <div class="row"><div class="r-label">Speaker</div><div class="r-value">Belle Lomu</div></div>
+        <div class="row music"><div class="r-label">Music</div><div class="r-value">Jesus, We Welcome You</div></div>
+        <div class="row"><div class="r-label">Speaker</div><div class="r-value">Zariah Arzaga</div></div>
+        <div class="row music"><div class="r-label">Music</div><div class="r-value">He Sent His Son</div></div>
+        <div class="row"><div class="r-label">Speaker</div><div class="r-value">Laakea Taomia</div></div>
+        <div class="row music"><div class="r-label">Music</div><div class="r-value">Do You Have Room</div></div>
+        <div class="row"><div class="r-label">Speaker</div><div class="r-value">Tane Taomia</div></div>
+        <div class="row music"><div class="r-label">Music</div><div class="r-value">O Holy Night</div></div>
+        <div class="row"><div class="r-label">Speaker</div><div class="r-value">James Pale</div></div>
+        <div class="row music"><div class="r-label">Music</div><div class="r-value">Carol of the Bells</div></div>
+        <div class="row"><div class="r-label">Speaker</div><div class="r-value">TBA</div></div>
+        <div class="row music"><div class="r-label">Music</div><div class="r-value">Have a Very Merry Christmas</div></div>
+        <div class="row"><div class="r-label">Comments</div><div class="r-value">Bishop Ken Arima</div></div>
         <div class="section-mark">Closing</div>
-        <div class="row"><div class="r-label">Closing Hymn</div><div class="r-value"><a class="hymn-link" href="https://www.churchofjesuschrist.org/study/manual/hymns/joy-to-the-world?lang=eng" target="_blank" rel="noopener" aria-label="Hymn 201, Joy to the World — lyrics on the Church website"><span class="hymn-no">201</span>Joy to the World</a></div></div>
-        <div class="row"><div class="r-label">Closing Prayer</div><div class="r-value">Karlie Furtado</div></div>
+        <div class="row"><div class="r-label">Closing Hymn</div><div class="r-value"><a class="hymn-link" href="https://www.churchofjesuschrist.org/study/manual/hymns/the-first-noel?lang=eng" target="_blank" rel="noopener" aria-label="Hymn 213, The First Noel — lyrics on the Church website"><span class="hymn-no">213</span>The First Noel</a> — Choir</div></div>
       </main>
 
       <footer>
@@ -755,7 +781,7 @@
       // Real program data pulled from the Kapālama Ward sacrament planning
       // sheet. Only public program fields are kept here — no contact
       // information, no attendance figures.
-      var SUNDAYS = [{"1st Speaker": "Elder Masina", "2nd Speaker": "Elder Higley", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "Nora Waiwaiole", "Closing Hymn": "201 Joy to the World", "Closing Prayer": "Elder Buchanan", "Conducting": "Karl Maua'i", "Date": "11/29/26", "Last Speaker": "Ellis, Puna - Stake High Councilor", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "206 Away in a Manger", "Opening Hymn": "78 God of Our Fathers, Whose Almighty Hand", "Opening Prayer": "Elder Serr", "Organist": "Ryo Oshiro", "Presiding Authority": "Pres Mark Ellis", "Sacrament Hymn": "181 Jesus of Nazareth, Savior and King"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "Lori Lomu", "Closing Hymn": "213 The First Noel", "Closing Prayer": "Jacob, Robert Quiming", "Conducting": "Dean Davis", "Date": "12/6/26", "Last Speaker": "Fast Sunday", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "202 Oh, Come, All Ye Faithful", "Opening Prayer": "Jacob, Marlene Quiming", "Organist": "Rebecca Chock", "Presiding Authority": "Dean Davis", "Sacrament Hymn": "191 Behold the Great Redeemer Die"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "Fujiwara, Nani", "4th Speaker": "", "Announcements": "", "Chorister": "Lori Lomu", "Closing Hymn": "201 Joy to the World", "Closing Prayer": "Furtado, Karlie Milena Ho'ohenopilikealoha", "Conducting": "Bishop Ken Arima", "Date": "12/13/26", "Last Speaker": "Fujiwara, Leimana", "Music after 2nd speaker": "", "Music after Sacrament": "Musical Number - Ziona Lyman, Malie Lyman & Pomai Fatongia", "Music before last speaker": "Musical Number - Amber Tai-Hook, Kalani Shelford, Anna Logan, and Nani Fujiwara", "Opening Hymn": "209 Hark! The Herald Angels Sing", "Opening Prayer": "Furtado, Haylie Pearl Keaomālamalamaohaʻehaʻe", "Organist": "Ryo Oshiro", "Presiding Authority": "Pres Mark Ellis", "Sacrament Hymn": "172 In Humility, Our Savior"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "204 Silent Night", "Closing Prayer": "", "Conducting": "Bishop Ken Arima", "Date": "12/20/26", "Last Speaker": "", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "209 Hark! The Herald Angels Sing", "Opening Prayer": "", "Organist": "Nora Waiwaiole", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": "169 As Now We Take the Sacrament", "Theme": "Christmas Program by Ryo"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "260 Who's on the Lord's Side?", "Closing Prayer": "", "Conducting": "Bishop Ken Arima", "Date": "12/27/26", "Last Speaker": "", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "Waiwaiole Fam", "Opening Hymn": "212 Far, Far Away on Judea's Plains", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": "195 How Great the Wisdom and the Love"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/3/27", "Last Speaker": "Fast Sunday", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "215 Ring Out, Wild Bells", "Opening Prayer": "", "Organist": "Rebecca Chock", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/10/27", "Last Speaker": "", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "Mary Lou Hardisty", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/17/27", "Last Speaker": "Robert Hardisty", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Nora Waiwaiole", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "Alatini, Ramona", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/24/27", "Last Speaker": "Alatini, Helu", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/31/27", "Last Speaker": "Fast Sunday", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}];
+      var SUNDAYS = [{"1st Speaker": "Elder Masina", "2nd Speaker": "Elder Higley", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "Nora Waiwaiole", "Closing Hymn": "201 Joy to the World", "Closing Prayer": "Elder Buchanan", "Conducting": "Karl Maua'i", "Date": "11/29/26", "Last Speaker": "Ellis, Puna - Stake High Councilor", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "206 Away in a Manger", "Opening Hymn": "78 God of Our Fathers, Whose Almighty Hand", "Opening Prayer": "Elder Serr", "Organist": "Ryo Oshiro", "Presiding Authority": "Pres Mark Ellis", "Sacrament Hymn": "181 Jesus of Nazareth, Savior and King"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "Lori Lomu", "Closing Hymn": "213 The First Noel", "Closing Prayer": "Jacob, Robert Quiming", "Conducting": "Dean Davis", "Date": "12/6/26", "Last Speaker": "Fast Sunday", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "202 Oh, Come, All Ye Faithful", "Opening Prayer": "Jacob, Marlene Quiming", "Organist": "Rebecca Chock", "Presiding Authority": "Dean Davis", "Sacrament Hymn": "191 Behold the Great Redeemer Die"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "Fujiwara, Nani", "4th Speaker": "", "Announcements": "", "Chorister": "Lori Lomu", "Closing Hymn": "201 Joy to the World", "Closing Prayer": "Furtado, Karlie Milena Ho'ohenopilikealoha", "Conducting": "Bishop Ken Arima", "Date": "12/13/26", "Last Speaker": "Fujiwara, Leimana", "Music after 2nd speaker": "", "Music after Sacrament": "Musical Number - Ziona Lyman, Malie Lyman & Pomai Fatongia", "Music before last speaker": "Musical Number - Amber Tai-Hook, Kalani Shelford, Anna Logan, and Nani Fujiwara", "Opening Hymn": "209 Hark! The Herald Angels Sing", "Opening Prayer": "Furtado, Haylie Pearl Keaomālamalamaohaʻehaʻe", "Organist": "Ryo Oshiro", "Presiding Authority": "Pres Mark Ellis", "Sacrament Hymn": "172 In Humility, Our Savior"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "Lori Lomu", "Closing Hymn": "213 The First Noel", "Closing Prayer": "", "Conducting": "Bishop Ken Arima", "Date": "12/20/26", "Last Speaker": "", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "209 Hark! The Herald Angels Sing", "Opening Prayer": "", "Organist": "Nora Waiwaiole", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": "169 As Now We Take the Sacrament", "Theme": "Christmas Program by Ryo"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "260 Who's on the Lord's Side?", "Closing Prayer": "", "Conducting": "Bishop Ken Arima", "Date": "12/27/26", "Last Speaker": "", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "Waiwaiole Fam", "Opening Hymn": "212 Far, Far Away on Judea's Plains", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": "195 How Great the Wisdom and the Love"}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/3/27", "Last Speaker": "Fast Sunday", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "215 Ring Out, Wild Bells", "Opening Prayer": "", "Organist": "Rebecca Chock", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/10/27", "Last Speaker": "", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "Mary Lou Hardisty", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/17/27", "Last Speaker": "Robert Hardisty", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Nora Waiwaiole", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "Alatini, Ramona", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/24/27", "Last Speaker": "Alatini, Helu", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}, {"1st Speaker": "", "2nd Speaker": "", "3rd Speaker": "", "4th Speaker": "", "Announcements": "", "Chorister": "", "Closing Hymn": "", "Closing Prayer": "", "Conducting": "Dean Davis", "Date": "1/31/27", "Last Speaker": "Fast Sunday", "Music after 2nd speaker": "", "Music after Sacrament": "", "Music before last speaker": "", "Opening Hymn": "", "Opening Prayer": "", "Organist": "Ryo Oshiro", "Presiding Authority": "Bishop Ken Arima", "Sacrament Hymn": ""}];
 
       // Entries that are program labels rather than people. When one of
       // these appears in a speaker slot or the Theme field, it is shown as
@@ -938,7 +964,44 @@
         return '<div class="section-mark">' + esc(text) + "</div>";
       }
 
+      // ============================================================
+      // ONE-OFF CUSTOM PROGRAM — Sunday, December 20, 2026 ONLY.
+      // Kapalama's Christmas program order, directed 2026-12-19/20.
+      // Future data-only sync edits MUST preserve this special case
+      // verbatim. It is keyed by the date 2026-12-20, so it never
+      // affects any other Sunday, which renders exactly as before.
+      //
+      // For 2026-12-20: presiding, conducting, organist, chorister,
+      // opening hymn, opening prayer, sacrament hymn, and closing
+      // prayer stay dynamic from the embedded dataset above (prayers
+      // show whenever the dataset has them — never hardcode them
+      // blank). The "Christmas Program by Ryo" banner is kept. The
+      // Speakers & Music section is the exact list below, in this
+      // exact order, INSTEAD OF the standard speaker/music slot flow
+      // (so dataset slots never duplicate these rows). Closing is
+      // 213 The First Noel — Choir, then the dataset closing prayer.
+      // ============================================================
+      var CUSTOM_PROGRAM_2026_12_20 = [
+        { label: "Speaker", value: "Belle Lomu" },
+        { label: "Music", value: "Jesus, We Welcome You" },
+        { label: "Speaker", value: "Zariah Arzaga" },
+        { label: "Music", value: "He Sent His Son" },
+        { label: "Speaker", value: "Laakea Taomia" },
+        { label: "Music", value: "Do You Have Room" },
+        { label: "Speaker", value: "Tane Taomia" },
+        { label: "Music", value: "O Holy Night" },
+        { label: "Speaker", value: "James Pale" },
+        { label: "Music", value: "Carol of the Bells" },
+        { label: "Speaker", value: "TBA" },
+        { label: "Music", value: "Have a Very Merry Christmas" },
+        { label: "Comments", value: "Bishop Ken Arima" }
+      ];
+      function isDec20_2026(s) {
+        return s._date.getFullYear() === 2026 && s._date.getMonth() === 11 && s._date.getDate() === 20;
+      }
+
       function renderProgram(s) {
+        var isDec20 = isDec20_2026(s);
         var html = "";
         html += '<h2 class="program-date">' + esc(longDate(s._date)) + "</h2>";
 
@@ -959,13 +1022,25 @@
         if (clean(s["Sacrament Hymn"])) html += row("Sacrament Hymn", hymnHTML(s["Sacrament Hymn"]));
         html += '<p class="tba" style="padding-bottom:6px;">Administration of the Sacrament</p>';
 
-        s._banners.forEach(function (banner) {
+        var banners = s._banners.slice();
+        if (isDec20 && banners.indexOf("Christmas Program by Ryo") === -1) banners.unshift("Christmas Program by Ryo");
+        banners.forEach(function (banner) {
           var kicker = banner === "Fast Sunday" ? "Fast &amp; Testimony Meeting" : "Special Program";
           html +=
             '<div class="special-banner"><p class="sb-kicker">' + kicker + "</p>" +
             '<p class="sb-title">' + esc(banner) + "</p></div>";
         });
 
+        if (isDec20) {
+          // 2026-12-20 only: Kapalama's exact custom order (see
+          // CUSTOM_PROGRAM_2026_12_20 above). The standard slot flow
+          // below is skipped entirely for this date, so nothing from
+          // the dataset speaker/music slots is duplicated.
+          html += sectionMark("Speakers & Music");
+          CUSTOM_PROGRAM_2026_12_20.forEach(function (item) {
+            html += row(item.label, esc(item.value), item.label === "Music" ? "music" : "");
+          });
+        } else {
         // Speakers & music, in meeting order:
         // music after sacrament → speakers → (music after 2nd speaker)
         // → (music before last speaker) → last speaker
@@ -993,10 +1068,15 @@
             else html += row("Speaker", personHTML(item.raw || item.name));
           });
         }
+        }
 
         // Closing
         html += sectionMark("Closing");
-        if (clean(s["Closing Hymn"])) html += row("Closing Hymn", hymnHTML(s["Closing Hymn"]));
+        if (isDec20) {
+          // 2026-12-20 only: closing song by the Choir. The bare hymn
+          // number keeps the usual bold-gold treatment and lyrics link.
+          html += row("Closing Hymn", hymnHTML("213 The First Noel") + " — Choir");
+        } else if (clean(s["Closing Hymn"])) html += row("Closing Hymn", hymnHTML(s["Closing Hymn"]));
         if (clean(s["Closing Prayer"])) html += row("Closing Prayer", personFieldHTML(s, "Closing Prayer"));
 
         if (clean(s["Announcements"])) {
@@ -1023,7 +1103,9 @@
         try {
           var card = document.getElementById("programCard");
           if (!card) return;
-          var rendered = renderProgram(SUNDAYS[DEFAULT_INDEX]);
+          var sunday = SUNDAYS[DEFAULT_INDEX];
+          if (card.classList) card.classList.toggle("dec20-2026", isDec20_2026(sunday));
+          var rendered = renderProgram(sunday);
           if (rendered && rendered !== card.innerHTML) card.innerHTML = rendered;
         } catch (e) { /* the static program in the card remains visible */ }
       }
